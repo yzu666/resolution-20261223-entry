@@ -7,8 +7,9 @@
 An entry for the make.fun bounty
 [The Resolution I Already Broke: One Funny Line](https://make.fun/c/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6).
 
-`main.py` writes one funny line in English — a New Year's resolution
-already broken, and how — to `/output/entry.txt`. The resolution was
+`main.py` writes one funny line in English (134 of the allowed 160
+characters) — a New Year's resolution already broken, and how — to
+`/output/entry.txt`. The resolution was
 no snacking after midnight; by 12:04 the cake was being eaten in the
 fridge light, rebranded as breakfast in another time zone.
 

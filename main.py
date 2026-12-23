@@ -1,4 +1,8 @@
-"""Write the confession of a New Year's resolution already broken."""
+"""Write the confession of a New Year's resolution already broken.
+
+The entry is a single funny line of at most 160 characters, written
+to ``/output/entry.txt`` (with a local ``output/`` fallback).
+"""
 
 import os
 
@@ -10,6 +14,7 @@ ENTRY = (
 
 def main() -> None:
     """Write the one-line entry where the grader expects it."""
+    assert len(ENTRY) <= 160, f"entry is {len(ENTRY)} chars, over the 160 limit"
     try:
         os.makedirs("/output", exist_ok=True)
         output_path = "/output/entry.txt"
